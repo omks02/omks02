@@ -1,0 +1,102 @@
+<svg width="100%" height="230" viewBox="0 0 1000 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="50%" stop-color="#0D1526" />
+      <stop offset="100%" stop-color="#081221" />
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="120" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="33%" stop-color="#D97706" />
+      <stop offset="66%" stop-color="#94A3B8" />
+      <stop offset="100%" stop-color="#FACC15" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <style>
+      .grid { stroke: rgba(56, 189, 248, 0.08); stroke-width: 1; }
+      .pipe-bg { stroke: #1E293B; stroke-width: 4; stroke-linecap: round; }
+      .pipe-flow {
+        stroke: url(#pipeGrad);
+        stroke-width: 3;
+        stroke-dasharray: 12 18;
+        animation: flow 1.8s linear infinite;
+      }
+      @keyframes flow {
+        to { stroke-dashoffset: -60; }
+      }
+      .pulse {
+        animation: pulseGlow 2.4s ease-in-out infinite;
+      }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+      .title { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; letter-spacing: 0.5px; }
+      .sub { font: 500 12px "SFMono-Regular", Consolas, monospace; fill: #38BDF8; letter-spacing: 1.5px; }
+      .node-title { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #F1F5F9; text-anchor: middle; }
+      .node-sub { font: 500 10px "SFMono-Regular", Consolas, monospace; fill: #94A3B8; text-anchor: middle; }
+      .badge { font: 600 10px "SFMono-Regular", Consolas, monospace; fill: #34D399; text-anchor: middle; }
+    </style>
+  </defs>
+
+  
+  <rect width="1000" height="230" rx="14" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5" />
+  <path class="grid" d="M0 46H1000M0 92H1000M0 138H1000M0 184H1000M100 0V230M200 0V230M300 0V230M400 0V230M500 0V230M600 0V230M700 0V230M800 0V230M900 0V230" />
+
+  
+  <text x="500" y="38" text-anchor="middle" class="sub">CLOUD DATA ENGINEERING • MEDALLION ARCHITECTURE • AI ANALYTICS</text>
+  <text x="500" y="65" text-anchor="middle" class="title">OM KSHIRSAGAR — DATA PIPELINE &amp; LAKEHOUSE ECOSYSTEM</text>
+
+  
+  <line x1="130" y1="135" x2="870" y2="135" class="pipe-bg" />
+  <line x1="130" y1="135" x2="870" y2="135" class="pipe-flow" filter="url(#glow)" />
+
+  
+  <g class="pulse" transform="translate(65, 98)">
+    <rect width="130" height="74" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="65" y="26" class="node-title">INGESTION</text>
+    <text x="65" y="43" class="node-sub">ADF • Fabric</text>
+    <text x="65" y="58" class="node-sub">15+ Sources</text>
+  </g>
+
+  
+  <g class="pulse" transform="translate(250, 98)">
+    <rect width="130" height="74" rx="10" fill="#1C140D" stroke="#D97706" stroke-width="1.5" />
+    <text x="65" y="26" class="node-title" fill="#FBBF24">BRONZE LAYER</text>
+    <text x="65" y="43" class="node-sub">ADLS Gen2</text>
+    <text x="65" y="58" class="node-sub">Raw Delta Lake</text>
+  </g>
+
+  
+  <g class="pulse" transform="translate(435, 98)">
+    <rect width="130" height="74" rx="10" fill="#111827" stroke="#94A3B8" stroke-width="1.5" />
+    <text x="65" y="26" class="node-title">SILVER LAYER</text>
+    <text x="65" y="43" class="node-sub">Azure Databricks</text>
+    <text x="65" y="58" class="node-sub">PySpark • SQL</text>
+  </g>
+
+  
+  <g class="pulse" transform="translate(620, 98)">
+    <rect width="130" height="74" rx="10" fill="#1A1708" stroke="#FACC15" stroke-width="1.5" />
+    <text x="65" y="26" class="node-title" fill="#FDE047">GOLD LAYER</text>
+    <text x="65" y="43" class="node-sub">Unity Catalog</text>
+    <text x="65" y="58" class="node-sub">Star Schema</text>
+  </g>
+
+  
+  <g class="pulse" transform="translate(805, 98)">
+    <rect width="130" height="74" rx="10" fill="#0D192B" stroke="#34D399" stroke-width="1.5" />
+    <text x="65" y="26" class="node-title">BI &amp; AI AGENTS</text>
+    <text x="65" y="43" class="node-sub">Power BI • Genie</text>
+    <text x="65" y="58" class="node-sub">Direct Lake</text>
+  </g>
+
+  
+  <text x="500" y="206" class="badge">⚡ -35% Pipeline Runtime   •   🛡️ 99.9% Uptime   •   📊 18+ Power BI Dashboards   •   🖥️ 4,000+ Servers Tracked</text>
+</svg>
