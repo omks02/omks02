@@ -1,4 +1,4 @@
-![MasterHead](https://user-images.githubusercontent.com/99876749/204871672-98eeac12-1d33-4f4a-9aa3-c0d820b6d942.gif)
+![Data Engineering Pipeline Banner](./gemini-svg.svg)
 
 <h1 align="center">Hi 👋, I'm Om Kshirsagar</h1>
 <h3 align="center">Data Engineer | Azure Databricks, Microsoft Fabric & Power BI Developer from Pune, India 🇮🇳</h3>
